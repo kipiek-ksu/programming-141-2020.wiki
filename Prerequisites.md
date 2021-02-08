@@ -19,3 +19,11 @@ Having popular Linux distributions or macOS you may already have all programs ne
 If you don't - install it with your package manager, like `apt install git` for Debian/Ubuntu-based or `brew install git` for macOS.
 
 Or just visit [git-scm.com/downloads](https://git-scm.com/downloads) and follow steps for your OS.
+
+#### Git in PyCharm
+
+Having PyCharm you already have Git integration plugin. 
+
+It is recommended to use PyCharm integrations for work with version control. 
+
+Check Git tab in bottom left and Git branches in bottom right corners.
