@@ -35,11 +35,11 @@ For this and any further tasks copy your task to the python file in the comment.
 
 For pasting multiline comments use Triple-double-quoted string `"""... your multiline  comment here ...""""`. This also have special sense for Python.
 
-In the case other is not declared you could name the main file of your program like `main.py`. 
+In case, there is no other prescriptions, you can name the main file of your program like `main.py`. 
 
 Be sure to leave empty line in the end of file. 
 
-Your `labs/name-surname/lab_0/task_0/main.py` could starts like following:
+Your `labs/name-surname/lab_0/task_0/main.py` could start like following:
 
 ```python
 """
