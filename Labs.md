@@ -1,13 +1,13 @@
 # All labs
 
-You have to choice `Your number MOD variants amount` variant for each task. The sample:
+Your task number is chosen by:  `<your index in register> MOD <amount of tasks>`. The sample:
 
 ---
 11. Petrov.
 12. Ivanov.
 
 ---
-Zero task have only `one` variant (`0` one). 
+Task `#0` has only 1 variant. 
 
 Ivanov has to choice `12 MOD 1 == 0` one. 
 
