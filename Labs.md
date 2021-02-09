@@ -93,13 +93,12 @@ function_name(function_arg_to_be_passed_to_function)
 The sample of the splitting, that could be used:
 
 ```python
-first_arg = input("First argument: ")
-second_arg = input("Second argument: ")
-
 def sum_two_numbers_equation(first, second):
     result = first_arg + second_arg
     return f"{first_arg} + {second_arg} = {result}"
 
+first_arg = input("First argument: ")
+second_arg = input("Second argument: ")
 
 print(sum_two_numbers_equation(first_arg, second_arg))
 ```
@@ -110,6 +109,22 @@ String formatting.
 The sample above used `f-string` syntax. Check other ways and their differences and choose best for you [https://habr.com/ru/post/462179/](https://habr.com/ru/post/462179/).
 
 Author of the course definitely prefers f-strings where possible. 
+
+---
+Python modules.
+
+Each Python program is a `module` and could be `imported` to another program.
+
+The module is being executed on the first import to a program.
+
+Prevent any module `I/O operations` from being executed on import using following boilerplate:
+
+```python
+if __name__ == '__main__':
+    # your I/O operations and functions calls
+    arg = input()
+    print(arg)
+```
 
 ---
 
