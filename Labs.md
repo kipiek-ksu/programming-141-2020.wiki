@@ -11,7 +11,14 @@ Zero task have only `one` variant (`0` one).
 
 Ivanov has to choice `12 MOD 1 == 0` one. 
 
-For a task with `10` variants he has to choice `12 MOD 10 == 2`, for a task with `20` variants - `12 MOD 20 == 12` one. 
+For a task with `10` variants he has to choice `12 MOD 10 == 2`, for a task with `20` variants - `12 MOD 20 == 12` one.
+
+---
+Useful tips:
+
+`N` means natural number [https://en.wikipedia.org/wiki/Natural_number](https://en.wikipedia.org/wiki/Natural_number)
+
+`R` means real number [https://en.wikipedia.org/wiki/Real_number](https://en.wikipedia.org/wiki/Real_number)
 
 ---
 
