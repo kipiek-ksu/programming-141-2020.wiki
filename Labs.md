@@ -18,10 +18,10 @@ For a task with `10` variants he has to choice `12 MOD 10 == 2`, for a task with
 
 ## Lab 0. Hello world
 
-### Task 0. Variant 0.
+### Task 0.
 
 ---
-A Python program that displays the message `Hello, World!`
+0. A Python program that displays the message `Hello, World!`
 
 ---
 For this and any further tasks copy your task to the python file in the comment. Precede it with your variant with it the separate line, followed  by an empty line.
@@ -36,7 +36,7 @@ Your `labs/name-surname/lab_0/task_0/main.py` could starts like following:
 
 ```python
 """
-Variant 0.
+Variant 0. 
 
 A Python program that displays the message `Hello, World!`
 """
@@ -45,4 +45,49 @@ A Python program that displays the message `Hello, World!`
 
 You could use `print()` function in your first program. This is the simplest method to output _any_ data.
 
-For string constants use double `"..."` or single `'...'` quotes. 
+For string constants use double `"..."` or single `'...'` quotes.
+
+| Input | Output |
+| ----- | ------ |
+| | `Hello, World!` |
+
+
+
+## Lab 1. Basics
+
+### Task 0.
+
+---
+0. A Python program that expects exactly two numbers (both from `N` or `R`) from keyboard and displays their sum preceded by math expression.
+0. A Python program that expects exactly two numbers (both from `N` or `R`) from keyboard and displays their difference preceded by math expression.
+0. A Python program that expects exactly two numbers (both from `N` or `R`) from keyboard and displays their multiplication preceded by math expression.
+0. A Python program that expects exactly two numbers (both from `N` or `R`) from keyboard and displays their quotient preceded by math expression.
+
+---
+
+| Input | Output |
+| ----- | ------ |
+| `2 5` | `2 + 5 = 7` |
+| `2 5.1` | `2 - 5.1 = -3.09` |
+
+### Task 1.
+
+---
+0. A Python program that expects three numbers (`a`, `b`, `c`) from keyboard, solves `a*x^2 + b*x + c = 0` and displays ordered `List` of all possible roots in `R`, empty `List` otherwise.
+
+---
+
+| Input | Output |
+| ----- | ------ |
+| `1 4 0` | `[-4, 0]` |
+| | |
+
+---
+---
+---
+To be used...
+
+| Input | Output |
+| ----- | ------ |
+| | |
+| | |
