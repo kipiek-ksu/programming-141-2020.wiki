@@ -9,9 +9,9 @@ Your task number is chosen by:  `<your index in register> MOD <amount of tasks>`
 ---
 Task `#0` has only 1 variant. 
 
-Ivanov has to choice `12 MOD 1 == 0` one. 
+Ivanov has to choose `12 MOD 1 == 0` one. 
 
-For a task with `10` variants he has to choice `12 MOD 10 == 2`, for a task with `20` variants - `12 MOD 20 == 12` one.
+For a task with `10` variants he has to choose `12 MOD 10 == 2`, for a task with `20` variants - `12 MOD 20 == 12` one.
 
 ---
 Useful tips:
