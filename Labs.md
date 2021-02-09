@@ -127,6 +127,39 @@ if __name__ == '__main__':
 ```
 
 ---
+Unittests.
+
+Test your program.
+
+Create a separate `test.py` file in your task folder.
+
+Put the following boilerplate to file:
+
+```python
+import unittest  # library that provides functionality for tests
+from main import your_function_name  # main is your program module name; it is file name without ".py" part
+
+
+class TestSumNumbers(unittest.TestCase):  # class name describes functionality to be tested. Have to be inherited from TestCase
+
+    def test_sum_two_numbers(self):  # each "test_" function tests separate piece of functionality 
+        cases = (
+            (2, 3, 5),  # each case consists of input and output data
+            (3, 4, 7),
+        )
+        for arg1, arg2, expected in cases:  # loop over cases, each case will be unpacked to variables arg1, arg2 etc.
+            with self.subTest(f"{arg1} + {arg2} = {expected}"):  # Store some useful data of the case to sub test name
+                actual = your_function_name(arg1, arg2)  # calculate your actual result
+                self.assertEqual(actual, expected)  # assert that actual results of your functions equals to the expected
+
+
+if __name__ == '__main__':  # ... only in the case we run test.py directly...
+    unittest.main()  # ... run unittests
+
+```
+
+
+---
 
 | Input | Output |
 | ----- | ------ |
