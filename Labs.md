@@ -71,6 +71,47 @@ For string constants use double `"..."` or single `'...'` quotes.
 0. A Python program that expects exactly two numbers (both from `N` or `R`) from keyboard and displays their quotient preceded by math expression.
 
 ---
+Split your program into a functions. 
+
+Considering that the programs are still small, it is enough to extract evaluations part and separate it from input and output.
+
+This way you could easily change input and output source: for example, call your evaluations with inputs from a file or other program.
+
+General function declaration and call syntax are the following:
+
+```python
+def function_name(function_param):
+    # some evaluations
+    return # some result
+
+
+function_arg_to_be_passed_to_function = 1
+
+function_name(function_arg_to_be_passed_to_function)
+```
+
+The sample of the splitting, that could be used:
+
+```python
+first_arg = input("First argument: ")
+second_arg = input("Second argument: ")
+
+def sum_two_numbers_equation(first, second):
+    result = first_arg + second_arg
+    return f"{first_arg} + {second_arg} = {result}"
+
+
+print(sum_two_numbers_equation(first_arg, second_arg))
+```
+
+---
+String formatting.
+
+The sample above used `f-string` syntax. Check other ways and their differences and choose best for you [https://habr.com/ru/post/462179/](https://habr.com/ru/post/462179/).
+
+Author of the course definitely prefers f-strings where possible. 
+
+---
 
 | Input | Output |
 | ----- | ------ |
