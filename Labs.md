@@ -90,6 +90,24 @@ For string constants use double `"..."` or single `'...'` quotes.
 | | |
 
 ---
+
+### Task 2.
+
+---
+0. A Python program that expects one number (`N`) from the keyboard and displays the sum of positive numbers from `N` less than the number provided.
+0. A Python program that expects one number (`N`) from the keyboard and displays the multiplication of positive numbers from `N` less than the number provided.
+0. A Python program that expects one number (`N`) from the keyboard and displays the sum of odd numbers from `N` less than the number provided.
+0. A Python program that expects one number (`N`) from the keyboard and displays the multiplication of even numbers from `N` not more than the number provided.
+
+---
+
+| Input | Output |
+| ----- | ------ |
+| `5` | `15` |
+| | |
+
+---
+
 ---
 ---
 To be used...
