@@ -1,17 +1,24 @@
 # All labs
 
-Your task number is chosen by:  `<your index in register> MOD <amount of tasks>`. The sample:
+Your task numbers is chosen by:  
+
+`<your index in register> MOD <amount of tasks>`; 
+`<your index in register> + 7 MOD <amount of tasks>`; 
+`<your index in register> + 14 MOD <amount of tasks>`; 
+`<your index in register> + 21 MOD <amount of tasks>`; 
+`<your index in register> + 28 MOD <amount of tasks>`; 
+
+
+The sample:
 
 ---
 11. Petrov.
 12. Ivanov.
 
 ---
-Task `#0` has only 1 variant. 
+Task `#1` has 20 variants. 
 
-Ivanov has to choose `12 MOD 1 == 0` one. 
-
-For a task with `10` variants he has to choose `12 MOD 10 == 2`, for a task with `20` variants - `12 MOD 20 == 12` one.
+Ivanov has to choose `12 MOD 20 == 12`, `12 + 7 MOD 20 == 19`, `12 + 14 MOD 20 == 6`, `12 + 21 MOD 20 == 13`, `12 + 28 MOD 20 == 0 (take last one, 20)`,  ones. 
 
 ---
 Useful tips:
