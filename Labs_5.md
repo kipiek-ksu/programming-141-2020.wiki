@@ -119,6 +119,20 @@ if __name__ == '__main__':  # ... only in the case we run test.py directly...
 ```
 В `task_X.py` помістіть функцію, котра виконує необхідні обчислення. 
 
+Імпортуйте необхідні функції з модулю
+
+```python
+from typing import List
+# your_module_name is your program module name; it is file name without ".py" part
+# foo_x... are your functions name
+from list_utils import foo_2, foo_5, foo_7 #...
+
+def bar(list_: List[List[int]]) -> List:
+    # Не виконуйте жодних I/O операцій в функції!
+    # Виконайте необхідні обчислення над отриманим в аргументі списком і поверніть результат
+    return list_
+```
+
 `Написати програму` читати як `написати функцію`
 
 `Задано список` читати як `отримайте список від користувача з використанням функцій`
